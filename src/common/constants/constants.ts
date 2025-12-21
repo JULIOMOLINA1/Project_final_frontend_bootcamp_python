@@ -1,6 +1,6 @@
 export const GROUP_KEYWORDS = {
   ESPADAS: [
-    "Ulquiorra", "Grimmjow", "Neliel", "Starrk", "Halibel", 
+    "Ulquiorra", "Grimmjow", "Nelliel", "Starrk", "Harribel",
     "Barragan", "Nnoitra", "Szayelaporro", "Zommari", "Aaroniero", "Yammy"
   ],
   GOTEI_13: [
