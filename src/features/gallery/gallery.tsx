@@ -51,7 +51,7 @@ export const Gallery = () => {
             <img
               src={pic.jpg.large_image_url || pic.jpg.image_url}
               alt={`Bleach episode ${index + 1}`}
-              className="w-full h-auto object-cover transform transition-transform duration-500 group-hover:scale-110"
+              className="w-full h-full object-cover transform transition-transform duration-500 group-hover:scale-110"
             />
 
             <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
