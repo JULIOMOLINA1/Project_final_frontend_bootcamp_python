@@ -37,7 +37,9 @@ export const Gallery = () => {
         <h1 className="text-4xl md:text-6xl font-black mb-5 text-center tracking-tighter md:mb-10 text-black dark:text-white">
           GALLERY <span className="text-red-600">ARCHIVE</span>
         </h1>
-        <p className="text-gray-600 dark:text-gray-400 mt-2 text-xl md:text-6xl ">Some Bleach episodes</p>
+        <p className="text-gray-600 dark:text-gray-400 mt-2 text-xl md:text-6xl ">
+          Some Bleach episodes
+        </p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-4">
@@ -48,11 +50,19 @@ export const Gallery = () => {
           >
             <img
               src={pic.jpg.large_image_url || pic.jpg.image_url}
-              alt={`Bleach Art ${index + 1}`}
+              alt={`Bleach episode ${index + 1}`}
               className="w-full h-auto object-cover transform transition-transform duration-500 group-hover:scale-110"
             />
 
             <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <a
+                href={`https://www.youtube.com/results?search_query=Bleach+Episode+${
+                  index + 1
+                }`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="absolute inset-0"
+              ></a>
               <span className="text-orange-300 font-bold border border-white px-4 py-1 rounded-full text-sm">
                 Watch
               </span>
