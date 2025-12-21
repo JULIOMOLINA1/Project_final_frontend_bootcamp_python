@@ -1,9 +1,14 @@
+import miFoto from '\public\bleach-title.jpg';
+
+
+
+
 export function Home() {
   return (
     <main>
       <section className="lg:flex lg:flex-col lg:justify-center lg:items-center md:flex md:flex-col md:justify-center md:items-center">
         <div className="flex overflow-hidden w-full p-5 justify-center items-center md:w-1/2 lg:h-60 lg:w-1/2 xl:w-1/3">
-          <img src="\public\bleach-title.jpg" className="dark:invert object-contain md:object-cover"/>
+          <img src={miFoto} className="dark:invert object-contain md:object-cover"/>
         </div>
 
         <div className="flex justify-center items-center w-full">
