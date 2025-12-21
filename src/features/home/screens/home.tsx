@@ -3,7 +3,7 @@ export function Home() {
     <main>
       <section className="lg:flex lg:flex-col lg:justify-center lg:items-center md:flex md:flex-col md:justify-center md:items-center">
         <div className="flex overflow-hidden w-full p-5 justify-center items-center md:w-1/2 lg:h-60 lg:w-1/2 xl:w-1/3">
-          <img src="src\assets\bleach-images\bleach-title.jpg" className="dark:invert object-contain md:object-cover"/>
+          <img src="\public\bleach-title.jpg" className="dark:invert object-contain md:object-cover"/>
         </div>
 
         <div className="flex justify-center items-center w-full">
@@ -13,7 +13,7 @@ export function Home() {
         </div>
 
         <div className="flex justify-center">
-          <img src="src\assets\bleach-images\main_10.jpg" className="object-cover md:w-3/4 lg:w-5/8 xl:w-1/2"/>
+          <img src="\public\main_10.jpg" className="object-cover md:w-3/4 lg:w-5/8 xl:w-1/2"/>
         </div>
 
         <div className="md:flex md:left-3 md:w-full">

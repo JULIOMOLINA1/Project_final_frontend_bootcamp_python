@@ -47,13 +47,13 @@ export const MenuOverLay = ({ isOpen, onClose }: MenuOverLayProps) => {
       <div className="block relative overflow-hidden w-full md:w-auto md:h-full">
         {theme === 'dark' ? (
           <img
-            src="/src/assets/bleach-images/BLEACH1.jpg"
+            src="/public/BLEACH1.jpg"
             className="brightness-100 contrast-125 w-full h-full object-cover z-10"
             alt="ichigo dark"
           />
         ) : (
           <img
-            src="/src/assets/bleach-images/ichigo-light.jpg"
+            src="/public/ichigo-light.jpg"
             className="contrast-150 w-full h-full object-cover z-10"
             alt="ichigo light"
           />
