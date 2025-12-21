@@ -56,25 +56,25 @@ export const Characters = () => {
         <CharacterSection
           title="Main Characters"
           characters={mainCharacters}
-          color="text-gray-300"
+          color="text-black dark:text-gray-300"
         />
 
         <CharacterSection
           title="Soul Society"
           characters={goteiCharacters}
-          color="text-orange-200"
+          color="text-orange-400 dark:text-orange-200"
         />
 
         <CharacterSection
           title="Espada & Arrancar"
           characters={espadaCharacters}
-          color="text-green-600"
+          color="text-green-800 dark:text-green-600"
         />
 
         <CharacterSection
           title="The Bounts"
           characters={bountCharacters}
-          color="text-yellow-600"
+          color="text-blue-600 dark:text-blue-400"
         />
       </div>
     </div>
