@@ -27,7 +27,7 @@ export const MenuOverLay = ({ isOpen, onClose }: MenuOverLayProps) => {
         </button>
       </div>
 
-      <div className="flex-1 flex items-center pl-10 z-30 absolute md:relative ml-10 md:ml-0 gap-10 justify-center mt-35 flex-col md:mt-0 font-black md:text-2xl lg:text-4xl">
+      <div className="flex-1 flex items-center pl-20 z-30 absolute text-red-600 md:text-black md:relative ml-10 md:ml-0 gap-10 justify-center mt-45 flex-col md:mt-0 font-black md:text-2xl lg:text-4xl">
         <Link to={`/`} onClick={onClose} className=" hover:text-red-600">
           <p>Introduction</p>
         </Link>
